@@ -46,6 +46,8 @@
 |港股|TickerPlant, Wind, Bloomberg|一般为毫秒至秒级|
 |加密货币|Binance, OKX, Coinbase Advanced Trade API|实时免费，最友好|
 
+做历史回放时，可以从 [CryptoHFTData](https://www.cryptohftdata.com/datasets/binance-orderbook-data) 免费下载币安现货和合约的 L2 盘口快照与增量更新。数据按小时存为 Parquet 文件，文件开头不一定有快照。重建盘口时，先载入完整快照，再按顺序应用增量更新。若发现更新序列中断，应从新的完整快照重新开始。
+
 **💰 三、Level-2 数据费用（粗略）**
 
 |**平台**|**月费用（参考）**|**备注**|
