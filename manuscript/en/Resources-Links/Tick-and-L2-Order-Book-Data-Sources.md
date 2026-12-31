@@ -46,6 +46,8 @@ Note: In mainland China, Level-2 real-time data requires authorization through *
 | Hong Kong Stocks | TickerPlant, Wind, Bloomberg | Generally millisecond to second level |
 | Cryptocurrency | Binance, OKX, Coinbase Advanced Trade API | Real-time free, most accessible |
 
+For historical replay, [CryptoHFTData](https://www.cryptohftdata.com/datasets/binance-orderbook-data) provides free hourly Parquet files with Binance spot and futures L2 snapshots and updates. An hour can start mid-stream. To reconstruct the book, start from a complete snapshot, apply updates in order, and restart from a fresh snapshot after any sequence gap.
+
 ## 3. Level-2 Data Costs (Approximate)
 
 | **Platform** | **Monthly Cost (Reference)** | **Notes** |
